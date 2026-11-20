@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: document-converter-api
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: FRONTEND_ORIGINS
+        value: https://professional-documen-b65k.bolt.host
+      - key: MAX_FILE_SIZE
+        value: "52428800"
